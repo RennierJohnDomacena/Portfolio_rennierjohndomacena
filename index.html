@@ -1,0 +1,87 @@
+<! DOCTYPE html >
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="Personal portfolio website">
+        <title>My Portfolio</title>
+    </head>
+    <body>
+        <h1>Rennier John Domacena</h1>
+        <nav>
+          <a href="#">Home</a>
+          <a href="#">Education</a>
+          <a href="#">Skills</a>
+          <a href ="#">Projects</a>
+          <a href="#">Contact</a>
+        </nav>
+        <hr>
+        <section id="about">
+          <h2>About me</h2>
+          <p>Hello,I am student learning HTML.This is my personal portfolio website created as a part of my activity.</p>
+           <img src="me.jpeg" alt="My Profile Picture" width="200" height="200">
+           <hr>
+        </section>
+        <section id="Education">
+          <h2>Education</h2>
+           <table border="1" cellpadding="10" cellspacing="0">
+             <tr>
+               <th>Year</th> 
+               <th>School</th> 
+               <th>Course/Level</th> 
+             </tr>
+             <tr>
+               <td>2020 - Present</td> 
+               <td>Sample University</td>
+               <td>Bachelor of Science in IT</td>
+             </tr>
+             <tr>
+                <td>2018 - 2020</td> 
+                <td>Sample Senior High School</td>
+                <td>STEM Strand</td>
+             </tr>
+             </table>
+             <hr>
+              <section id="skills"> 
+              <h2>Skills</h2> 
+              <ul> 
+              <li>HTML Basics</li> 
+              <li>Table Creation</li> 
+              <li>Form Handling</li> 
+              <li>Embedding Multimedia</li> 
+              </ul> 
+              <hr> 
+              </section>
+              <section id="projects"> 
+              <h2>Projects</h2>
+              <article> 
+              <h3>Sample Project 1</h3> 
+              <p>This project shows how I can embed videos and other multimedia in a webpage.</p> 
+              <iframe width="400" height="250" 
+              src="https://www.youtube.com/embed/tgbNymZ7vqY"></iframe> 
+              </article> 
+              <hr> 
+              </section>
+              <section id="contact"> 
+              <h2>Contact Me</h2> 
+              <form action="#" method="post"> 
+              <label for="name">Name:</label><br> 
+              <input type="text" id="name" name="name" required><br><br> 
+              <label for="email">Email:</label><br> 
+              <input type="email" id="email" name="email" required><br><br> 
+              <label for="message">Message:</label><br> 
+              <textarea id="message" name="message" rows="5" cols="30"></textarea><br><br> 
+              <p>Inquiry Type:</p> 
+              <input type="radio" id="general" name="inquiry" value="general"> 
+              <label for="general">General</label><br> 
+              <input type="radio" id="academic" name="inquiry" value="academic"> 
+              <label for="academic">Academic</label><br> 
+              <input type="radio" id="project" name="inquiry" value="project">
+               <label for="project">Project</label><br><br> 
+               <input type="submit" value="Send">  </form> 
+               <hr> 
+               </section>
+               <footer>
+                  <p>&copy; 2025 Rennier John Domacena. All rights reserved.</p>              
+               </footer>
+    </body>
+</html>
